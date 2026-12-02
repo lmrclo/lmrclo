@@ -1,7 +1,8 @@
 # Hi there, I'm Marcelo Poblete 👋
-### Senior Integration Engineer | DevOps, SRE & Cloud Systems
+### Senior Integration Engineer | DevOps, SRE & Cloud Systems | Founder at [Labs & Drops](https://labsndrops.dev)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-labsndrops.dev-2563eb?style=for-the-badge&logo=google-chrome&logoColor=white)](https://labsndrops.dev/profile/)
+[![Studio](https://img.shields.io/badge/Studio-%40labsndrops-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/labsndrops)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lmrclo/)
 [![Email](https://img.shields.io/badge/Email-hello@labsndrops.dev-10b981?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@labsndrops.dev)
 
@@ -21,20 +22,30 @@ I am a **Senior Integration & DevOps Engineer** based in Chile, specializing in 
 ### 🛠️ Tech Stack & Capabilities
 
 ```
-+------------------+-------------------------------------------------------------+
-| Domain           | Technologies & Tools                                        |
-+------------------+-------------------------------------------------------------+
-| Cloud & DevOps   | Docker, Kubernetes, Terraform, GitHub Actions, Linux        |
-| Databases & Data | MongoDB, PostgreSQL, SQL, Cloudflare D1, Data Pipelines     |
-| Architecture     | REST APIs, Microservices, Event-Driven, n8n Orchestration   |
-| Reliability      | Incident Response, Observability, Production Debugging      |
-| Security         | DevSecOps, SSH Signed Commits, Secret Hygiene, PBKDF2       |
-+------------------+-------------------------------------------------------------+
++------------------+----------------------------------------------------------------------------------+
+| Domain           | Technologies & Tools                                                             |
++------------------+----------------------------------------------------------------------------------+
+| Cloud & Edge     | Cloudflare Workers & Pages, Docker, Kubernetes, Terraform, GitHub Actions, Linux |
+| Databases & Data | MongoDB, PostgreSQL, SQL, Cloudflare D1, Data Pipelines                          |
+| Architecture     | REST APIs, Microservices, Event-Driven, Webpay Plus, n8n Orchestration           |
+| Reliability      | Incident Response, Observability, Production Debugging, E2E & CSP Gates          |
+| Security         | DevSecOps, SSH Signed Commits, Secret Hygiene, PBKDF2-HMAC-SHA-256               |
++------------------+----------------------------------------------------------------------------------+
 ```
 
 ---
 
-### 🔬 Featured Open-Source Labs & Tools
+### 🔬 Founder & Creator at [Labs & Drops](https://labsndrops.dev)
+
+I founded [**Labs & Drops**](https://github.com/labsndrops) in Santiago, Chile as an independent, privacy-first software studio built on a simple principle: *local-first software, zero telemetry, and transparent engineering*.
+
+* ❤️ [**Heartbeats Memories**](https://labsndrops.dev/hbm/) — Local-first countdowns, photos, music, and event budgeting across Android™ (Wallpaper, Floating App & Widget), Web PWA, and Linux Mint.
+* ⚡ **Edge & Commerce Architecture** — Designed and operate [labsndrops.dev](https://labsndrops.dev) on **Cloudflare Workers, Pages & D1**, integrating **Webpay Plus** checkout flows, deterministic licensing, bilingual portals (ES/EN), and automated CSP/E2E release gates.
+* 🧪 **Open Drops** — Free, auditable security and developer tools built from real operational needs ([labsndrops.dev/open-drops](https://labsndrops.dev/open-drops/)).
+
+---
+
+### 🧰 Featured Open-Source Labs & Tools
 
 * 🔐 [**generador-claves-hash**](https://github.com/lmrclo/generador-claves-hash): Local, deterministic password creator (*Claves con palabras*) powered by PBKDF2-HMAC-SHA-256 (100,000 iterations), 4,096-word Spanish dictionary (12 bits/word), uniform rejection sampling, Node.js CLI, Linux Mint desktop integration, and 14 automated tests. ([Live Demo](https://labsndrops.dev/open-drops/))
 * 🚨 [**mongodb-bash-incident-lab**](https://github.com/lmrclo/mongodb-bash-incident-lab): Practical SRE incident triage, diagnostics, and automated recovery lab for mission-critical MongoDB workloads on Linux (with Bash playbooks, cheatsheet, and Gitleaks CI).
